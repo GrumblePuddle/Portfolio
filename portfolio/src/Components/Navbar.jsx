@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import Portratt from "../Images/portratt.jpg";
+import Portratt from "../Images/Portratt.jpg";
 import AnimatedLink from "./AnimatedLink";
 
 const Navbar = ({ setPageState }) => {
