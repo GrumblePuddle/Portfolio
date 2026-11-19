@@ -1,5 +1,5 @@
 import { Mountain, Layers, Gamepad2, Mail, ArrowUpRight } from "lucide-react";
-import Portratt from "../Images/portratt2.jpg";
+import Portratt from "../Images/Portratt2.jpg";
 
 const hobbies = [
   { name: "Climbing", icon: Mountain },

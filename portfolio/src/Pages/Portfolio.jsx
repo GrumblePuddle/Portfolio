@@ -1,64 +1,15 @@
 import React from "react";
 import Card from "../Components/Card";
-import ProjectPopup from "../Components/ProjectPopup"; // Importing the ProjectPopup component
+import ProjectModule from "../Components/ProjectModule"; // Importing the ProjectPopup component
 import { useState } from "react";
+import projects from "../Data/projects"; // Importing the projects data
 
 const Portfolio = () => {
   const [preview, setPreview] = useState(false); // State to control the preview of projects
   const [previewBtn, setPreviewBtn] = useState("Show Projects"); // State to control the button text
   const [search, setSearch] = useState(""); // State to control the search input
-  const [popup, setPopup] = useState(false); // State to control the popup visibility
-  const [popupData, setPopupData] = useState({}); // State to control the popup data
-
-  // Sample project data
-  // In a real application, this data would likely come from an API or database
-  const projects = [
-    {
-      title: "Midgård",
-      tags: ["#JavaScript", "#React Native", "#Tailwind", "#CSS"],
-      info: "This is information about Project 1.",
-    },
-    {
-      title: "Game bot",
-      tags: ["#TypeScript", "#Electron", "#Tailwind", "#CSS", "#React"],
-      info: "This is information about Project 2.",
-    },
-    {
-      title: "Project 3",
-      tags: ["#JavaScript", "#React", "#Tailwind"],
-      info: "This is information about Project 3.",
-    },
-    {
-      title: "Project 4",
-      tags: ["#JavaScript", "#React", "#Tailwind"],
-      info: "This is information about Project 4.",
-    },
-    {
-      title: "Project 5",
-      tags: ["#JavaScript", "#React", "#Tailwind"],
-      info: "This is information about Project 5.",
-    },
-    {
-      title: "Project 6",
-      tags: ["#JavaScript", "#React", "#Tailwind"],
-      info: "This is information about Project 6.",
-    },
-    {
-      title: "Project 7",
-      tags: ["#JavaScript", "#React", "#Tailwind"],
-      info: "This is information about Project 7.",
-    },
-    {
-      title: "Project 8",
-      tags: ["#JavaScript", "#React", "#Tailwind"],
-      info: "This is information about Project 8.",
-    },
-    {
-      title: "Project 9",
-      tags: ["#JavaScript", "#React", "#Tailwind"],
-      info: "This is information about Project 9.",
-    },
-  ];
+  const [module, setModule] = useState(false); // State to control the popup visibility
+  const [moduleData, setModuleData] = useState({}); // State to control the popup data
 
   // Function to toggle the preview of projects
   // and change the button text accordingly
@@ -73,9 +24,9 @@ const Portfolio = () => {
 
   // Function to open the project popup
   // This function would likely set the state to show the popup with project details
-  const showPopup = (index) => {
-    setPopup(true);
-    setPopupData({
+  const showModule = (index) => {
+    setModule(true);
+    setModuleData({
       title: projects[index].title,
       info: projects[index].info,
       tags: projects[index].tags,
@@ -84,8 +35,8 @@ const Portfolio = () => {
 
   // Function to close the project popup
   // This function would likely set the state to hide the popup
-  const closePopup = () => {
-    setPopup(false);
+  const closeModule = () => {
+    setModule(false);
   };
 
   return (
@@ -135,18 +86,18 @@ const Portfolio = () => {
                 key={index}
                 pTitle={project.title}
                 pTags={project.tags}
-                onClick={() => showPopup(index)}
+                onClick={() => showModule(index)}
               />
             ))}
         </div>
       )}
-      {/* If popup is true, show the project popup */}
-      {popup && (
-        <ProjectPopup
-          pTitle={popupData.title}
-          pInfo={popupData.info}
-          pTags={popupData.tags}
-          onClick={closePopup}
+      {/* If module is true, show the project module */}
+      {module && (
+        <ProjectModule
+          pTitle={moduleData.title}
+          pInfo={moduleData.info}
+          pTags={moduleData.tags}
+          onClick={closeModule}
         />
       )}
     </div>

@@ -2,7 +2,7 @@ import React from "react";
 import { createPortal } from "react-dom";
 import botVideo from "../videos/aqworlds-bot.mp4"; // Import the video file
 
-const ProjectPopup = ({ pTitle, pInfo, onClick, pTags }) => {
+const ProjectModule = ({ pTitle, pInfo, onClick, pTags }) => {
   return createPortal(
     <div>
       <div
@@ -11,7 +11,7 @@ const ProjectPopup = ({ pTitle, pInfo, onClick, pTags }) => {
         onClick={onClick}
       >
         <div
-          className="bg-white rounded-lg shadow-lg p-6 max-w-md mx-auto"
+          className="bg-white rounded-lg shadow-lg p-6 max-w-3/5 mx-auto"
           onClick={(e) => e.stopPropagation()}
         >
           <h2 className="text-xl font-bold mb-4">{pTitle}</h2>
@@ -49,4 +49,4 @@ const ProjectPopup = ({ pTitle, pInfo, onClick, pTags }) => {
   );
 };
 
-export default ProjectPopup;
+export default ProjectModule;
