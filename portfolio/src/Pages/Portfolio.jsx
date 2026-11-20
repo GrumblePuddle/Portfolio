@@ -30,6 +30,9 @@ const Portfolio = () => {
       title: projects[index].title,
       info: projects[index].info,
       tags: projects[index].tags,
+      display:
+        projects[index].displayImage || projects[index].displayVideo || false,
+      source: projects[index].source || null,
     });
   };
 
@@ -97,6 +100,8 @@ const Portfolio = () => {
           pTitle={moduleData.title}
           pInfo={moduleData.info}
           pTags={moduleData.tags}
+          pDisplay={moduleData.display}
+          pSource={moduleData.source}
           onClick={closeModule}
         />
       )}

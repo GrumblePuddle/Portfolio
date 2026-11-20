@@ -8,11 +8,6 @@ const Card = ({ pTags, pTitle, onClick }) => {
       className="max-w-sm rounded-2xl overflow-hidden shadow-lg m-5 hover:scale-105 transition-transform duration-300 ease-in-out hover: cursor-pointer"
       onClick={onClick}
     >
-      <img
-        className="w-full"
-        src="/img/card-top.jpg"
-        alt="Sunset in the mountains"
-      />
       <div className="px-6 py-4">
         <div className="font-bold text-xl mb-2">{pTitle}</div>
         <p className="text-gray-700 text-base">
