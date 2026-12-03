@@ -12,7 +12,7 @@ const projects = [
       "#Expo",
     ],
     overView:
-      "Midgård is a location-based social mobile application designed to help people discover, connect and interact with others nearby. The application features an interactive radar, user profiles, messaging and local events.",
+      "Midgård is a location-based social mobile application designed to help people discover, connect and interact with others nearby. ",
     technicalChallenges:
       "The diffculty is always comming back to a project like this. The scale alone is challenging, but writing code in React Native and making it work on both iOS and Android is a complex task. The radar feature was particularly challenging, as it required real-time location tracking and smooth animations.",
     solution:
@@ -23,7 +23,7 @@ const projects = [
     tags: ["#TypeScript", "#Electron", "#Tailwind", "#CSS", "#React"],
     video: botVideo,
     overView:
-      "A desktop automation application developed for AdventureQuest Worlds. The application provides a graphical user interface that allows users to automate repetitive in-game tasks. ",
+      "A desktop automation application developed for AdventureQuest Worlds. The application provides a graphical user interface that allows users to automate repetitive in-game tasks. https://github.com/GrumblePuddle/AQWorlds-bot",
     technicalChallenges:
       "One of the main challenges was translating user-configured actions into reliable automated sequences.",
     solution:
@@ -33,7 +33,7 @@ const projects = [
     title: "Real-Estate-Marketplace",
     tags: ["#JavaScript", "#React", "#Tailwind", "#CSS", "#Firebase"],
     overView:
-      "A real estate marketplace designed to allow users to browse, search and publish properties for sale. The project focuses on creating a clean user experience supported by authentication and database integration.",
+      "A real estate marketplace designed to allow users to browse, search and publish properties for sale. The project focuses on creating a clean user experience supported by authentication and database integration. https://github.com/GrumblePuddle/real-estate-marketplace",
     technicalChallenges:
       "One of the challenges was keeping search filters synchronized with the application's state and URL.",
     solution:
@@ -43,7 +43,7 @@ const projects = [
     title: "Genesis-Design",
     tags: ["#HTML", "#CSS"],
     overView:
-      "This was a project I was doing for School. The goal was to create a responsive design for a fictional company called Genesis Design.",
+      "This was a project I was doing for School. The goal was to create a responsive design for a fictional company called Genesis Design. https://github.com/GrumblePuddle/Genesis-design",
     technicalChallenges:
       "We had a time frame of 10 hours to complete the project.",
     solution: "Solution for Project 4.",
@@ -52,7 +52,7 @@ const projects = [
     title: "Responsive-Design",
     tags: ["#HTML", "#CSS", "SCSS"],
     overView:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. https://github.com/GrumblePuddle/Responsive-design",
     technicalChallenges: "Challenge for Project 5.",
     solution: "Solution for Project 5.",
   },
@@ -60,7 +60,7 @@ const projects = [
     title: "Website-Design",
     tags: ["#HTML", "#CSS", "SCSS"],
     overView:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. https://github.com/GrumblePuddle/Website-design",
     technicalChallenges: "Challenge for Project 6.",
     solution: "Solution for Project 6.",
   },
