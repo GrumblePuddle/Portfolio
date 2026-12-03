@@ -34,8 +34,8 @@ const About = () => {
             </p>
 
             <p className="text-slate-600 leading-relaxed">
-              My background includes frontend and backend development, as well
-              as teaching JavaScript and React.
+              I bealive in writing readable and maintainable code that is easy
+              to understand and modify.
             </p>
 
             <p className="text-slate-600 leading-relaxed">

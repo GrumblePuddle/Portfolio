@@ -22,22 +22,23 @@ const Portfolio = () => {
     }
   };
 
-  // Function to open the project popup
-  // This function would likely set the state to show the popup with project details
-  const showModule = (index) => {
+  // Function to open the project module
+  // This function would likely set the state to show the module with project details
+  const showModule = (project) => {
     setModule(true);
     setModuleData({
-      title: projects[index].title,
-      info: projects[index].info,
-      tags: projects[index].tags,
-      display:
-        projects[index].displayImage || projects[index].displayVideo || false,
-      source: projects[index].source || null,
+      title: project.title,
+      info: project.info,
+      tags: project.tags,
+      video: project.video || null,
+      overView: project.overView || "",
+      technicalChallenges: project.technicalChallenges || "",
+      solution: project.solution || "",
     });
   };
 
-  // Function to close the project popup
-  // This function would likely set the state to hide the popup
+  // Function to close the project module
+  // This function would likely set the state to hide the module
   const closeModule = () => {
     setModule(false);
   };
@@ -50,7 +51,7 @@ const Portfolio = () => {
       </h1>
       <p className="text-lg text-center mt-4 max-w-2xl mx-auto">
         Here are some of my projects that I have worked on. Each project
-        showcases my skills in web development, design, and problem-solving.
+        showcases my skills in programming, design, and problem-solving.
       </p>
       <div className="flex justify-center mt-6">
         {/* Button to toggle the preview of projects */}
@@ -77,7 +78,7 @@ const Portfolio = () => {
       {/* Filter projects based on the search input and map over them to create cards */}
       {/* The projects are filtered based on the tags that include the search input */}
       {preview && (
-        <div className="flex justify-center mt-8 flex-wrap max-w-7xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 auto-rows-fr gap-6 mt-8 max-w-7xl mx-auto px-4 mb-20">
           {projects
             .filter((project) =>
               project.tags.some((tag) =>
@@ -89,7 +90,8 @@ const Portfolio = () => {
                 key={index}
                 pTitle={project.title}
                 pTags={project.tags}
-                onClick={() => showModule(index)}
+                pOverView={project.overView}
+                onClick={() => showModule(project)}
               />
             ))}
         </div>
@@ -98,10 +100,11 @@ const Portfolio = () => {
       {module && (
         <ProjectModule
           pTitle={moduleData.title}
-          pInfo={moduleData.info}
           pTags={moduleData.tags}
-          pDisplay={moduleData.display}
-          pSource={moduleData.source}
+          pVideo={moduleData.video}
+          pOverView={moduleData.overView}
+          pTechnicalChallenges={moduleData.technicalChallenges}
+          pSolution={moduleData.solution}
           onClick={closeModule}
         />
       )}

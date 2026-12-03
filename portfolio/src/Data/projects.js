@@ -3,21 +3,66 @@ import botVideo from "../videos/aqworlds-bot.mp4"; // Import the video file
 const projects = [
   {
     title: "Midgård",
-    tags: ["#JavaScript", "#React Native", "#Tailwind", "#CSS"],
-    info: "This is information about Project 1.",
-    displayImage: true,
+    tags: [
+      "#JavaScript",
+      "#React Native",
+      "#Tailwind",
+      "#CSS",
+      "#Firebase",
+      "#Expo",
+    ],
+    overView:
+      "Midgård is a location-based social mobile application designed to help people discover, connect and interact with others nearby. The application features an interactive radar, user profiles, messaging and local events.",
+    technicalChallenges:
+      "The diffculty is always comming back to a project like this. The scale alone is challenging, but writing code in React Native and making it work on both iOS and Android is a complex task. The radar feature was particularly challenging, as it required real-time location tracking and smooth animations.",
+    solution:
+      "I implemented a low-pass filter to smooth compass readings, creating a more stable and responsive radar experience.",
   },
   {
     title: "Game bot",
     tags: ["#TypeScript", "#Electron", "#Tailwind", "#CSS", "#React"],
-    info: "This is information about Project 2.",
-    displayVideo: true,
-    source: botVideo,
+    video: botVideo,
+    overView:
+      "A desktop automation application developed for AdventureQuest Worlds. The application provides a graphical user interface that allows users to automate repetitive in-game tasks. ",
+    technicalChallenges:
+      "One of the main challenges was translating user-configured actions into reliable automated sequences.",
+    solution:
+      "I developed automation logic that executes repetitive actions through a desktop interface, reducing the need for manual input.",
   },
   {
-    title: "Project 3",
-    tags: ["#JavaScript", "#React", "#Tailwind"],
-    info: "This is information about Project 3.",
+    title: "Real-Estate-Marketplace",
+    tags: ["#JavaScript", "#React", "#Tailwind", "#CSS", "#Firebase"],
+    overView:
+      "A real estate marketplace designed to allow users to browse, search and publish properties for sale. The project focuses on creating a clean user experience supported by authentication and database integration.",
+    technicalChallenges:
+      "One of the challenges was keeping search filters synchronized with the application's state and URL.",
+    solution:
+      "I implemented URL-based filtering using React Router's search parameters, allowing users to share filtered search results and retain their filters when refreshing the page.",
+  },
+  {
+    title: "Genesis-Design",
+    tags: ["#HTML", "#CSS"],
+    overView:
+      "This was a project I was doing for School. The goal was to create a responsive design for a fictional company called Genesis Design.",
+    technicalChallenges:
+      "We had a time frame of 10 hours to complete the project.",
+    solution: "Solution for Project 4.",
+  },
+  {
+    title: "Responsive-Design",
+    tags: ["#HTML", "#CSS", "SCSS"],
+    overView:
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    technicalChallenges: "Challenge for Project 5.",
+    solution: "Solution for Project 5.",
+  },
+  {
+    title: "Website-Design",
+    tags: ["#HTML", "#CSS", "SCSS"],
+    overView:
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    technicalChallenges: "Challenge for Project 6.",
+    solution: "Solution for Project 6.",
   },
 ];
 
