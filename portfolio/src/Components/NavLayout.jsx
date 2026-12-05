@@ -1,6 +1,5 @@
 import { Outlet, useLocation } from "react-router-dom";
 import Navbar from "./Navbar";
-import ProjectCarousel from "./ProjectCarusel";
 import { useState, useEffect } from "react";
 
 const NavLayout = () => {

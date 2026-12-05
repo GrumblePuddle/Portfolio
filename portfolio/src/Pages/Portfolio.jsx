@@ -31,6 +31,7 @@ const Portfolio = () => {
       info: project.info,
       tags: project.tags,
       video: project.video || null,
+      images: project.Images || [],
       overView: project.overView || "",
       technicalChallenges: project.technicalChallenges || "",
       solution: project.solution || "",
@@ -91,6 +92,7 @@ const Portfolio = () => {
                 pTitle={project.title}
                 pTags={project.tags}
                 pOverView={project.overView}
+                pImage={project.Images?.[0]} // Pass the first image if available
                 onClick={() => showModule(project)}
               />
             ))}
@@ -102,6 +104,7 @@ const Portfolio = () => {
           pTitle={moduleData.title}
           pTags={moduleData.tags}
           pVideo={moduleData.video}
+          pImages={moduleData.images}
           pOverView={moduleData.overView}
           pTechnicalChallenges={moduleData.technicalChallenges}
           pSolution={moduleData.solution}

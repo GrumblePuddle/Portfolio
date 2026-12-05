@@ -1,6 +1,6 @@
 import React from "react";
 
-const Card = ({ pTags, pTitle, onClick, pOverView }) => {
+const Card = ({ pTags, pTitle, onClick, pOverView, pImage }) => {
   const tags = pTags;
 
   return (
@@ -8,6 +8,15 @@ const Card = ({ pTags, pTitle, onClick, pOverView }) => {
       className="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform duration-300 ease-in-out cursor-pointer flex flex-col"
       onClick={onClick}
     >
+      {pImage && (
+        <div className="aspect-video overflow-hidden bg-gray-100">
+          <img
+            src={pImage}
+            alt={`${pTitle} preview`}
+            className="w-full h-full object-cover"
+          />
+        </div>
+      )}
       <div className="px-6 py-4">
         <div className="font-bold text-xl mb-2">{pTitle}</div>
         <p className="text-gray-700 text-base">{pOverView}</p>

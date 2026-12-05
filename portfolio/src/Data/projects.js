@@ -1,4 +1,11 @@
 import botVideo from "../videos/aqworlds-bot.mp4"; // Import the video file
+import GenesisImage1 from "../Images/Genesis-design1.png";
+import GenesisImage2 from "../Images/Genesis-design2.png";
+import GenesisImage3 from "../Images/Genesis-design3.png";
+import GenesisImage4 from "../Images/Genesis-design4.png";
+import ResponsiveImage1 from "../Images/Responsive-design1.png";
+import WebsiteImage1 from "../Images/Website-design-image.png";
+import WebsiteVideo1 from "../videos/Website-design-video.mp4"; // Import the video file
 
 const projects = [
   {
@@ -45,8 +52,9 @@ const projects = [
     overView:
       "This was a project I was doing for School. The goal was to create a responsive design for a fictional company called Genesis Design. https://github.com/GrumblePuddle/Genesis-design",
     technicalChallenges:
-      "We had a time frame of 10 hours to complete the project.",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
     solution: "Solution for Project 4.",
+    Images: [GenesisImage1, GenesisImage2, GenesisImage3, GenesisImage4],
   },
   {
     title: "Responsive-Design",
@@ -55,14 +63,18 @@ const projects = [
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. https://github.com/GrumblePuddle/Responsive-design",
     technicalChallenges: "Challenge for Project 5.",
     solution: "Solution for Project 5.",
+    Images: [ResponsiveImage1],
   },
   {
     title: "Website-Design",
     tags: ["#HTML", "#CSS", "SCSS"],
     overView:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. https://github.com/GrumblePuddle/Website-design",
-    technicalChallenges: "Challenge for Project 6.",
+    technicalChallenges:
+      "We had a time frame of 10 hours to complete the project.",
     solution: "Solution for Project 6.",
+    Images: [WebsiteImage1],
+    video: WebsiteVideo1,
   },
 ];
 
