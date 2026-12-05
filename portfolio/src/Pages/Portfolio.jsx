@@ -47,10 +47,10 @@ const Portfolio = () => {
   return (
     <div>
       {/* Header section with title and description */}
-      <h1 className="text-5xl font-bold text-center text-shadow-lg/20 text-white mt-10">
+      <h1 className="text-5xl font-bold text-center text-shadow-lg/20 text-gray-50 mt-10">
         My Portfolio
       </h1>
-      <p className="text-lg text-center mt-4 max-w-2xl mx-auto">
+      <p className="text-lg text-center mt-4 max-w-2xl mx-auto text-gray-300">
         Here are some of my projects that I have worked on. Each project
         showcases my skills in programming, design, and problem-solving.
       </p>
@@ -58,7 +58,7 @@ const Portfolio = () => {
         {/* Button to toggle the preview of projects */}
         <button
           onClick={changePreview}
-          className="px-6 py-2 font-semibold rounded-lg shadow-md hover:scale-105 transition-transform duration-300"
+          className="px-6 py-2 font-semibold rounded-lg shadow-md hover:scale-105 transition-transform duration-300 bg-surface text-text"
         >
           {previewBtn}
         </button>
@@ -68,7 +68,7 @@ const Portfolio = () => {
         <div className="flex justify-center mt-8 max-w-7xl mx-auto">
           <input
             type="text"
-            className="border border-gray-300 rounded-lg px-4 py-2 w-1/3"
+            className="border border-border rounded-lg px-4 py-2 w-1/3 bg-border placeholder:text-text text-heading"
             placeholder="Search technology..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}

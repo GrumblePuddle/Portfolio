@@ -1,7 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-lightmode-bg: #efefd0;
+  --color-body: #111827;
+  --color-surface: #1f2937;
+  --color-border: #374151;
+  --color-heading: #f9fafb;
+  --color-text: #d1d5db;
+  --color-links: #60a5fa;
+  --color-links-hover: #93c5fd;
 }
 
 /* Spinner Animation */
@@ -23,42 +29,4 @@
   100% {
     transform: rotate(360deg);
   }
-}
-
-/* Gradient Background Animation */
-
-@keyframes gradient {
-  0% {
-    background-position: 0% 0%;
-  }
-  50% {
-    background-position: 100% 100%;
-  }
-  100% {
-    background-position: 0% 0%;
-  }
-}
-
-.animate-gradient {
-  background-size: 200% 200%;
-  animation: gradient 12s ease infinite;
-}
-
-/* Carousel Scroll Animation */
-@keyframes carousel-scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-.animate-carousel-scroll {
-  animation: carousel-scroll 40s linear infinite;
-}
-
-/* 🔑 Här pausar vi animationen när man hovrar över gruppen */
-.group:hover .animate-carousel-scroll {
-  animation-play-state: paused;
 }

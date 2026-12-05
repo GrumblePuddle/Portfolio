@@ -29,7 +29,7 @@ const NavLayout = () => {
   }, [location.pathname]);
 
   return (
-    <div className="bg-[conic-gradient(at_top,_#f5f1ec,_#e8e3d7,_#f5f1ec)] min-h-screen flex flex-col">
+    <div className="bg-gray-900 min-h-screen flex flex-col">
       <Navbar setPageState={setPageState} />
       <div className="flex-1 overflow-hidden relative">
         <div className={animationClasses[pageState]}>

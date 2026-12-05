@@ -11,16 +11,6 @@ const About = () => {
   return (
     <main className=" text-white">
       <div className="max-w-5xl mx-auto px-6 py-16 md:py-24">
-        {/* Heading */}
-        <section className="mb-16">
-          <h1 className="text-5xl md:text-6xl font-bold tracking-tight text-shadow-lg/20">
-            About Me<span className="text-violet-400">.</span>
-          </h1>
-          <p className="text-slate-600 mt-4 text-lg">
-            Developer, problem solver & curious mind.
-          </p>
-        </section>
-
         {/* Introduction */}
         <section className="grid grid-cols-1 md:grid-cols-3 gap-12 items-center mb-20">
           <div className="md:col-span-2 space-y-5">
