@@ -1,5 +1,11 @@
-import { Mountain, Layers, Gamepad2, Mail, ArrowUpRight } from "lucide-react";
 import Portratt from "../Images/Portratt2.jpg";
+import AboutCard from "../Components/AboutCard";
+import { useState } from "react";
+import { Mountain, Gamepad2, Layers } from "lucide-react";
+import TravelingImg from "../Images/traveling-img1.jpg";
+import TravelingImg2 from "../Images/traveling-img2.jpg";
+import TravelingImg3 from "../Images/traveling-img3.jpg";
+import { createPortal } from "react-dom";
 
 const hobbies = [
   { name: "Climbing", icon: Mountain },
@@ -8,125 +14,206 @@ const hobbies = [
 ];
 
 const About = () => {
+  const [showMore, setShowMore] = useState(false);
+  const [selectedImage, setSelectedImage] = useState(null);
   return (
-    <main className=" text-white">
-      <div className="max-w-5xl mx-auto px-6 py-16 md:py-24">
-        {/* Introduction */}
-        <section className="grid grid-cols-1 md:grid-cols-3 gap-12 items-center mb-20">
-          <div className="md:col-span-2 space-y-5">
-            <h2 className="text-3xl font-semibold text-shadow-lg/20">
-              Hello, I'm Gustav.
+    <main>
+      <div className="max-w-5xl mx-auto mt-10 px-4">
+        <img
+          src={Portratt}
+          alt="Portratt"
+          className="w-42 h-42 rounded-full object-cover mx-auto border-4 border-border"
+        ></img>
+        <h1 className="text-5xl font-bold text-center text-heading mt-4">
+          About Me
+        </h1>
+        <p className="text-lg text-center mt-4 max-w-2xl mx-auto text-text">
+          From experimenting with GameMaker at the age of 12 to developing
+          complete web and mobile applications with modern technologies, my
+          journey in programming has always been driven by solving real world
+          problems. With the help of AI, creating huge projects has never been
+          easier, however my highest priority has always been to become the best
+          programmer I can be, and to keep learning new things.
+        </p>
+        <button
+          onClick={() => setShowMore(!showMore)}
+          className="px-6 py-2 font-semibold rounded-lg shadow-md hover:scale-105 transition-transform duration-300 bg-surface text-text center mx-auto mt-6 block"
+        >
+          {showMore ? "Show Less" : "Show More"}
+        </button>
+      </div>
+
+      {showMore && (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 max-w-7xl mx-auto mt-12 md:mt-20 px-4 pb-10">
+          <AboutCard className="md:col-span-2">
+            <h2 className="text-heading text-2xl font-bold">
+              Education & Experience
             </h2>
 
-            <p className="text-slate-600 leading-relaxed">
-              I'm a developer from Sweden who likes to play around with code and
-              create applications that solve problems
-            </p>
+            <div className="grid grid-cols-[auto_1fr] gap-x-6 gap-y-4 mt-5">
+              <span className="text-heading font-semibold">2022 - 2023</span>
 
-            <p className="text-slate-600 leading-relaxed">
-              I bealive in writing readable and maintainable code that is easy
-              to understand and modify.
-            </p>
+              <p className="text-text">
+                Front-end development studies at Sundsgårdens folkhögskola.
+              </p>
 
-            <p className="text-slate-600 leading-relaxed">
-              I enjoy working with both frontend and backend technologies but my
-              strength lies in frontend development
-            </p>
-          </div>
+              <span className="text-heading font-semibold">2023 - 2024</span>
 
-          {/* Profile image */}
-          <div className="aspect-[3/4] rounded-2xl bg-zinc-800 overflow-hidden">
-            <img
-              src={Portratt}
-              alt="Gustav Liffner"
-              className="w-full h-full object-cover"
-            />
-          </div>
-        </section>
+              <p className="text-text">
+                Back-end development studies at Sundsgårdens folkhögskola.
+              </p>
 
-        <div className="border-t border-zinc-800 mb-16" />
+              <span className="text-heading font-semibold">2024 - 2025</span>
 
-        {/* My Journey */}
-        <section className="mb-20">
-          <h2 className="text-3xl font-semibold mb-10 text-shadow-lg/20">
-            My Journey
-          </h2>
-
-          <div className="relative border-l border-zinc-700 ml-2 space-y-10">
-            <div className="relative pl-8">
-              <div className="absolute -left-[5px] top-2 w-[9px] h-[9px] rounded-full bg-violet-400" />
-
-              <h3 className="text-xl font-medium">
-                Frontend & Backend Development
-              </h3>
-              <p className="text-slate-600 mt-2 leading-relaxed">
-                Studied web development at Sundsgårdens folkhögskola, focusing
-                on modern web technologies and application development.
+              <p className="text-text">
+                JavaScript/React Teacher at Sundsgårdens
               </p>
             </div>
+          </AboutCard>
 
-            <div className="relative pl-8">
-              <div className="absolute -left-[5px] top-2 w-[9px] h-[9px] rounded-full bg-violet-400" />
+          <AboutCard className="md:col-span-2">
+            <h2 className="text-heading text-2xl font-bold">My journey</h2>
+            <p className="text-text mt-3">
+              My interest in programming started at a very young age, but I
+              didn't jump in to it straight away. I started with GameMakers own
+              programming language GML. And this kind of gave me the basics I
+              needed to start learning other things. At the age of 16 I started
+              experimenting with JavaScript. I began building my own small
+              projects like calculators, small games and other small web
+              applications. After I graduated high school I started studying
+              front-end development at Sundsgårdens folkhögskola. After a year
+              of studying front-end development I decided to continue my studies
+              and learn back-end development as well, which then later led to me
+              becoming a JavaScript/React teacher at Sundsgårdens folkhögskola.
+            </p>
+          </AboutCard>
 
-              <h3 className="text-xl font-medium">
-                Teaching JavaScript & React
-              </h3>
-              <p className="text-slate-600 mt-2 leading-relaxed">
-                Worked as a programming teacher, helping students understand
-                JavaScript, React and modern frontend development.
-              </p>
+          <section className="col-span-full">
+            <div className="flex flex-wrap justify-center gap-5">
+              <AboutCard className="w-50 text-center">
+                <i className="devicon-react-original text-6xl text-blue-500"></i>
+                <h2 className="text-heading text-xl font-bold">React</h2>
+              </AboutCard>
+
+              <AboutCard className="w-50 text-center">
+                <i className="devicon-nodejs-plain text-6xl text-green-500"></i>
+                <h2 className="text-heading text-xl font-bold">Node.js</h2>
+              </AboutCard>
+
+              <AboutCard className="w-50 text-center">
+                <i className="devicon-firebase-plain text-6xl text-yellow-500"></i>
+                <h2 className="text-heading text-xl font-bold">Firebase</h2>
+              </AboutCard>
+
+              <AboutCard className="w-50 text-center">
+                <i className="devicon-githubcopilot-plain text-6xl text-purple-500"></i>
+                <h2 className="text-heading text-xl font-bold">Copilot</h2>
+              </AboutCard>
             </div>
+          </section>
 
-            <div className="relative pl-8">
-              <div className="absolute -left-[5px] top-2 w-[9px] h-[9px] rounded-full bg-violet-400" />
+          <section className="col-span-full lg:col-start-2 lg:col-span-2">
+            <h2 className="text-heading text-2xl font-bold text-center mb-5">
+              Favourite technologies
+            </h2>
+            <p className="text-text text-center">
+              React, Node.js, Firebase, GitHub Copilot, TypeScript, Tailwind
+              CSS. These are just some of the technologies I enjoy working with,
+              and I am always eager to learn more and explore new tools and
+              frameworks in the ever-evolving world of web development.
+            </p>
+          </section>
 
-              <h3 className="text-xl font-medium">
-                Building Personal Projects
-              </h3>
-              <p className="text-slate-600 mt-2 leading-relaxed">
-                Creating applications like Midgård, exploring mobile
-                development, user experiences and creative problem-solving.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <div className="border-t border-zinc-800 mb-16" />
-
-        {/* Beyond the Code */}
-        <section className="mb-20">
-          <h2 className="text-3xl font-semibold mb-5 text-shadow-lg/20">
-            Beyond the Code
-          </h2>
-
-          <p className="text-slate-600 leading-relaxed max-w-2xl mb-8">
-            When I'm not programming, you'll probably find me climbing, playing
-            card games with friends or exploring something new.
-          </p>
-
-          <div className="flex flex-wrap gap-4">
-            {hobbies.map((hobby) => {
-              const Icon = hobby.icon;
-
-              return (
-                <div
-                  key={hobby.name}
-                  className="
-                    flex items-center gap-3
-                    hover:scale-105 transition-transform duration-300 shadow-md
-                    rounded-xl px-5 py-4
-                    
-                    
-                  "
+          <AboutCard className="md:col-span-2">
+            <h2 className="text-heading text-xl font-bold">
+              Exploring the world
+            </h2>
+            <p className="text-text">
+              Travelling solo through Southeast Asia for four months taught me
+              to adapt to new environments, embrace challenges and step outside
+              my comfort zone.
+            </p>
+            <div className="grid grid-cols-3 gap-3 mt-5">
+              {[TravelingImg, TravelingImg2, TravelingImg3].map((image) => (
+                <button
+                  key={image}
+                  onClick={() => setSelectedImage(image)}
+                  className="cursor-zoom-in"
+                  aria-label="View full image"
                 >
-                  <Icon size={22} className="text-violet-400" />
-                  <span className="text-slate-600">{hobby.name}</span>
-                </div>
-              );
-            })}
-          </div>
-        </section>
-      </div>
+                  <img
+                    src={image}
+                    alt="Traveling"
+                    className="w-full aspect-[4/3] object-cover rounded-lg hover:opacity-80 transition-opacity"
+                  />
+                </button>
+              ))}
+            </div>
+          </AboutCard>
+
+          <AboutCard className="md:col-span-2">
+            <h2 className="text-heading text-xl font-bold">Beyond the code</h2>
+            <p className="text-text">
+              Outside of programming, I enjoy climbing, gaming and playing
+              trading card games with friends.
+            </p>
+            <div className="flex flex-wrap gap-4 mt-4 justify-center">
+              <div className="bg-border p-5 border-2 rounded-lg border-border">
+                <Mountain size={32} className="text-blue-500" />
+                <p className="text-text">Climbing</p>
+              </div>
+              <div className="bg-border p-5 border-2 rounded-lg border-border">
+                <Gamepad2 size={32} className="text-green-500" />
+                <p className="text-text">Gaming</p>
+              </div>
+              <div className="bg-border p-5 border-2 rounded-lg border-border">
+                <Layers size={32} className="text-purple-500" />
+                <p className="text-text">Trading Card Games</p>
+              </div>
+            </div>
+          </AboutCard>
+
+          <AboutCard className="md:col-span-full flex flex-col items-center justify-center">
+            <h2 className="text-heading text-xl font-bold">What's next?</h2>
+            <p className="text-text">
+              I'm looking for an opportunity to grow as a software developer,
+              collaborate with passionate people and contribute to meaningful
+              projects.
+            </p>
+            <div className="flex gap-4 mt-4">
+              <button className="bg-border text-heading px-4 py-2 rounded-3xl hover:bg-blue-600">
+                CV
+              </button>
+              <button className="bg-border text-heading px-4 py-2 rounded-3xl hover:bg-blue-600">
+                Resume
+              </button>
+            </div>
+          </AboutCard>
+        </div>
+      )}
+      {selectedImage &&
+        createPortal(
+          <div
+            className="fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-5 cursor-zoom-out"
+            onClick={() => setSelectedImage(null)}
+          >
+            <img
+              src={selectedImage}
+              alt="Traveling"
+              className="max-w-full max-h-[90vh] object-contain rounded-lg cursor-default"
+              onClick={(e) => e.stopPropagation()}
+            />
+
+            <button
+              className="absolute top-5 right-5 text-white text-3xl cursor-pointer"
+              onClick={() => setSelectedImage(null)}
+              aria-label="Close image"
+            >
+              &times;
+            </button>
+          </div>,
+          document.body,
+        )}
     </main>
   );
 };

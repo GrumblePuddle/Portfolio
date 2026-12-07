@@ -6,10 +6,12 @@ import GenesisImage4 from "../Images/Genesis-design4.png";
 import ResponsiveImage1 from "../Images/Responsive-design1.png";
 import WebsiteImage1 from "../Images/Website-design-image.png";
 import WebsiteVideo1 from "../videos/Website-design-video.mp4"; // Import the video file
+import AQWorldsBotImage1 from "../Images/aqworlds-bot-image1.png"; // Import the image file
+import AQWorldsBotImage2 from "../Images/aqworlds-bot-image2.png"; // Import the image file
 
 const projects = [
   {
-    title: "Midgård",
+    title: "Social Application",
     tags: [
       "#JavaScript",
       "#React Native",
@@ -19,9 +21,9 @@ const projects = [
       "#Expo",
     ],
     overView:
-      "Midgård is a location-based social mobile application designed to help people discover, connect and interact with others nearby. ",
+      "A location-based social mobile application designed to help people discover, connect and interact with others nearby. ",
     technicalChallenges:
-      "The diffculty is always comming back to a project like this. The scale alone is challenging, but writing code in React Native and making it work on both iOS and Android is a complex task. The radar feature was particularly challenging, as it required real-time location tracking and smooth animations.",
+      "The difficulty is always coming back to a project like this. The scale alone is challenging, but writing code in React Native and making it work on both iOS and Android is a complex task. The radar feature was particularly challenging, as it required real-time location tracking and smooth animations.",
     solution:
       "I implemented a low-pass filter to smooth compass readings, creating a more stable and responsive radar experience.",
   },
@@ -29,6 +31,7 @@ const projects = [
     title: "Game bot",
     tags: ["#TypeScript", "#Electron", "#Tailwind", "#CSS", "#React"],
     video: botVideo,
+    images: [AQWorldsBotImage1, AQWorldsBotImage2],
     overView:
       "A desktop automation application developed for AdventureQuest Worlds. The application provides a graphical user interface that allows users to automate repetitive in-game tasks. https://github.com/GrumblePuddle/AQWorlds-bot",
     technicalChallenges:
@@ -54,7 +57,7 @@ const projects = [
     technicalChallenges:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
     solution: "Solution for Project 4.",
-    Images: [GenesisImage1, GenesisImage2, GenesisImage3, GenesisImage4],
+    images: [GenesisImage1, GenesisImage2, GenesisImage3, GenesisImage4],
   },
   {
     title: "Responsive-Design",
@@ -63,7 +66,7 @@ const projects = [
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. https://github.com/GrumblePuddle/Responsive-design",
     technicalChallenges: "Challenge for Project 5.",
     solution: "Solution for Project 5.",
-    Images: [ResponsiveImage1],
+    images: [ResponsiveImage1],
   },
   {
     title: "Website-Design",
@@ -73,7 +76,7 @@ const projects = [
     technicalChallenges:
       "We had a time frame of 10 hours to complete the project.",
     solution: "Solution for Project 6.",
-    Images: [WebsiteImage1],
+    images: [WebsiteImage1],
     video: WebsiteVideo1,
   },
 ];
