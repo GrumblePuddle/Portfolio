@@ -53,29 +53,30 @@ const projects = [
     title: "Genesis-Design",
     tags: ["#HTML", "#CSS"],
     overView:
-      "This was a project I was doing for School. The goal was to create a responsive design for a fictional company called Genesis Design. https://github.com/GrumblePuddle/Genesis-design",
+      "This was a project I was doing for School. The goal was to create a responsive figma design for a fictional company called Genesis Design. https://github.com/GrumblePuddle/Genesis-design",
     technicalChallenges:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-    solution: "Solution for Project 4.",
+      "The challenge in this project was to get everything to be the correct size with the help of grid and flexbox. I also had to make sure that the design was responsive and looked good on all screen sizes.",
+    solution:
+      "I used CSS grid and flexbox to create a responsive layout that adapts to different screen sizes. I also used media queries to adjust the design for smaller screens.",
     images: [GenesisImage1, GenesisImage2, GenesisImage3, GenesisImage4],
   },
   {
     title: "Responsive-Design",
     tags: ["#HTML", "#CSS", "SCSS"],
     overView:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. https://github.com/GrumblePuddle/Responsive-design",
-    technicalChallenges: "Challenge for Project 5.",
-    solution: "Solution for Project 5.",
+      "School project focusing on creating a responsive figma design with pure HTML and CSS. https://github.com/GrumblePuddle/Responsive-design",
+    technicalChallenges: "",
+    solution: "",
     images: [ResponsiveImage1],
   },
   {
     title: "Website-Design",
     tags: ["#HTML", "#CSS", "SCSS"],
     overView:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. https://github.com/GrumblePuddle/Website-design",
+      "School project focusing on creating a responsive website design with pure HTML and CSS. https://github.com/GrumblePuddle/Website-design",
     technicalChallenges:
       "We had a time frame of 10 hours to complete the project.",
-    solution: "Solution for Project 6.",
+    solution: "Not so much a technical challenge, but a time challenge.",
     images: [WebsiteImage1],
     video: WebsiteVideo1,
   },
