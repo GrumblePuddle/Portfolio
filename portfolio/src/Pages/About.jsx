@@ -106,8 +106,8 @@ const About = () => {
               </AboutCard>
 
               <AboutCard className="w-50 text-center">
-                <i className="devicon-githubcopilot-plain text-6xl text-purple-500"></i>
-                <h2 className="text-heading text-xl font-bold">Copilot</h2>
+                <i className="devicon-tailwindcss-plain text-6xl text-blue-500"></i>
+                <h2 className="text-heading text-xl font-bold">Tailwind CSS</h2>
               </AboutCard>
             </div>
           </section>
