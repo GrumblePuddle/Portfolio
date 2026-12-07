@@ -96,8 +96,8 @@ const About = () => {
               </AboutCard>
 
               <AboutCard className="w-50 text-center">
-                <i className="devicon-nodejs-plain text-6xl text-green-500"></i>
-                <h2 className="text-heading text-xl font-bold">Node.js</h2>
+                <i className="devicon-typescript-plain text-6xl text-blue-500"></i>
+                <h2 className="text-heading text-xl font-bold">TypeScript</h2>
               </AboutCard>
 
               <AboutCard className="w-50 text-center">
